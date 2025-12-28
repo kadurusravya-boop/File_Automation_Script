@@ -1,0 +1,26 @@
+2025-12-28 15:20:14,590 - INFO - Moved file_organizer.py to Others
+2025-12-28 15:20:14,595 - INFO - Moved file_organizer.py.txt to Documents
+2025-12-28 15:20:14,600 - ERROR - Error occurred: [WinError 32] The process cannot access the file because it is being used by another process: 'd:operations.log'
+2025-12-28 15:22:44,101 - INFO - Moved 5G technology.pptx to Others
+2025-12-28 15:22:44,105 - INFO - Moved ai-generated-8619793_1280.png to Images
+2025-12-28 15:22:44,107 - INFO - Moved ai-generated-8918729_1280.png to Images
+2025-12-28 15:22:44,111 - INFO - Moved ChromeSetup (1).exe to Others
+2025-12-28 15:22:44,113 - INFO - Moved ChromeSetup (2).exe to Others
+2025-12-28 15:22:44,113 - INFO - Moved ChromeSetup.exe to Others
+2025-12-28 15:22:44,113 - INFO - Moved comet_installer_latest.exe to Others
+2025-12-28 15:22:44,113 - INFO - Moved cook's theorem.pptx to Others
+2025-12-28 15:22:44,113 - INFO - Moved debug.log to Others
+2025-12-28 15:22:44,122 - INFO - Moved desktop.ini to Others
+2025-12-28 15:22:44,122 - INFO - Moved ilovepdf_pages-to-jpg.zip to Others
+2025-12-28 15:22:44,122 - INFO - Moved InstallationLog.txt to Documents
+2025-12-28 15:22:44,122 - INFO - Moved JavaCodingPack-0.4.2.exe to Others
+2025-12-28 15:22:44,122 - INFO - Moved jdk-19_windows-x64_bin.exe to Others
+2025-12-28 15:22:44,122 - INFO - Moved jdk-8u451-windows-x64.exe to Others
+2025-12-28 15:22:44,122 - INFO - Moved msys2-x86_64-20241208.exe to Others
+2025-12-28 15:22:44,122 - INFO - Moved msys2-x86_64-20250622.exe to Others
+2025-12-28 15:22:44,122 - INFO - Moved sejda-NNHWGM.zip to Others
+2025-12-28 15:22:44,122 - INFO - Moved turbo-c-3.7.8.9-installer_an5x4-1.exe to Others
+2025-12-28 15:22:44,122 - INFO - Moved Turbo.C.3.2 (1).zip to Others
+2025-12-28 15:22:44,130 - INFO - Moved Turbo.C.3.2.zip to Others
+2025-12-28 15:22:44,130 - INFO - Moved TurboCSetup.exe to Others
+2025-12-28 15:22:44,130 - INFO - Moved VSCodeUserSetup-x64-1.102.3.exe to Others
